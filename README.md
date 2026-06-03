@@ -55,6 +55,6 @@ git add -A && git commit -m "Update support FAQ" && git push
 
 ## Customization to-dos before/after launch
 
-- [ ] Replace `csgohile21345@gmail.com` everywhere with a dedicated support address (`support@replycheck.app`) once you own the domain.
+- [ ] Replace `replycheckapp@gmail.com` everywhere with a dedicated support address (`support@replycheck.app`) once you own the domain.
 - [ ] Replace the effective date (currently May 30, 2026) on any future material updates.
 - [ ] Optional: buy `replycheck.app` and point a `CNAME` file at it to get clean URLs (e.g. `replycheck.app/privacy`).
