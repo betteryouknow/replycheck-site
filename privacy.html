@@ -18,7 +18,7 @@
 
     <main>
       <h1 class="title">Privacy Policy</h1>
-      <p class="lead">Effective date: May 30, 2026</p>
+      <p class="lead">Effective date: October 31, 2026</p>
 
       <p>This Privacy Policy describes how the <strong>ReplyCheck: Message Writer</strong> iOS application ("ReplyCheck", "the app", "we", "us") handles your information. We built ReplyCheck to be useful without collecting personal data we don't need.</p>
 
@@ -29,12 +29,12 @@
       <ul>
         <li>We do not require an account, login, sign-up, or email.</li>
         <li>We do not use third-party analytics, advertising SDKs, or trackers.</li>
-        <li>We do not collect your name, phone number, contacts, location, or device identifiers.</li>
-        <li>We do not store any of your messages, screenshots, or rewrite history on our servers — there are no servers operated by us.</li>
+        <li>We do not ask for your name, phone number, contacts or location. The app uses the security records described below to authenticate AI requests.</li>
+        <li>We do not store any of your messages, screenshots, or rewrite history on our backend.</li>
       </ul>
 
       <h2>3. Information processed locally on your device</h2>
-      <p>The following data is stored only on your iPhone, in app-private storage. It never leaves your device through ReplyCheck:</p>
+      <p>The following data is stored only on your iPhone, in app-private storage. Submitted AI text is processed as described below; the following history and preferences remain stored locally:</p>
       <ul>
         <li>Your rewrite history (messages you rewrote and the suggestions returned).</li>
         <li>Replies you choose to save.</li>
@@ -47,7 +47,7 @@
       <h2>4. Information shared with third parties</h2>
       <h3>Google Gemini API</h3>
       <p>To generate rewrite suggestions, the text you submit (the message you ask ReplyCheck to rewrite and any optional situation context you type) is sent over an encrypted HTTPS connection to Google's Generative Language API ("Gemini"). Google's handling of that data is governed by Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
-      <p>We do not send any personally identifying metadata along with these requests. We do not send your device ID, IP-linked identifiers, contacts, location, or any data beyond the text you choose to rewrite.</p>
+      <p>We do not send your contacts or location to Google. App authentication and abuse-prevention records are processed separately by our backend as described below.</p>
 
       <h3>Screenshot reply feature</h3>
       <p>When you use the Screenshot reply feature, the screenshot itself is processed <em>on your device</em> by Apple's Vision framework to extract visible text. The image is never uploaded to us or any third party. Only the extracted text — the message you want to reply to — is then sent to Google Gemini, the same way a typed message would be.</p>
@@ -74,7 +74,11 @@
       <h2>9. Changes to this policy</h2>
       <p>We may update this Privacy Policy from time to time. The "Effective date" at the top will reflect when the latest version took effect. Material changes will also be reflected in the app where appropriate.</p>
 
-      <h2>10. Contact</h2>
+      <section id="secure-ai-processing-20261031"><h2>Secure AI processing and abuse prevention</h2>
+<p>In the security update, AI requests you choose to submit travel over HTTPS through our Cloudflare-hosted backend to Google Gemini. Our backend processes the submitted content and the generated response in memory without saving their contents.</p>
+<p>To authenticate the app, prevent abuse and control AI spending, the backend retains an opaque App Attest public key identifier and public key, assertion counters, short-lived challenge and rate-limit records, and usage totals. IP addresses are processed for connection security; our application rate-limit records use hashed values. These security records are separate from the content stored on your device and are not used for advertising or cross-app tracking. Public keys and counters are retained to verify future requests.</p>
+<p>Cloudflare provides backend hosting and network security. Google provides AI processing. Their handling of data is governed by their respective terms and privacy policies. Deleting local app content removes the on-device copy; it does not automatically remove the separate backend security records.</p></section>
+<h2>10. Contact</h2>
       <p>For any privacy questions or requests, email <a href="mailto:replycheckapp@gmail.com">replycheckapp@gmail.com</a>.</p>
 
       <hr />
