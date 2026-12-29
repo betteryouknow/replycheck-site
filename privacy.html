@@ -39,7 +39,7 @@
         <li>Your rewrite history (messages you rewrote and the suggestions returned).</li>
         <li>Replies you choose to save.</li>
         <li>Preferences such as your default tone, tone strength, and onboarding status.</li>
-        <li>Your daily free-rewrite count and date.</li>
+        <li>How many of your free rewrites and free screenshot replies you have used.</li>
         <li>A cached flag indicating whether your subscription is active.</li>
       </ul>
       <p>You can delete this data at any time via <strong>Settings → Delete all data</strong>, or by uninstalling the app.</p>
@@ -55,6 +55,8 @@
       <h3>Apple StoreKit and App Store</h3>
       <p>Subscription purchases are handled by Apple StoreKit. We never see your payment information. Apple shares with us only the anonymous transaction signature needed to verify whether your subscription is active. Refer to Apple's privacy policy at <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a>.</p>
       <p>We use RevenueCat to count installs and subscriptions. RevenueCat receives a random anonymous ID, your App Store purchase and subscription status for ReplyCheck, and basic technical information such as the app version, iOS version and country. It does not receive your name, your email or the content you enter in the app.</p>
+<h3>App steps</h3>
+<p>To see where people get stuck, the app sends our Cloudflare-hosted backend the steps taken in it (for example “introduction finished”, “plans shown”, “free limit reached”) with a random ID created on your device, the app version and the device language. These records contain no name, no email and none of your messages, screenshots or replies, and we do not link them to you.</p>
 
       <h2>5. What you should not submit</h2>
       <p>Because rewrite text is sent to Google Gemini for processing, do not paste highly sensitive content into ReplyCheck — for example government identification numbers, payment card data, medical records, passwords, or other secrets. ReplyCheck is intended for everyday communication text.</p>
@@ -67,7 +69,7 @@
 
       <h2>8. Your rights</h2>
       <ul>
-        <li><strong>Delete:</strong> use Settings → Delete all data, or uninstall the app, to remove every piece of data ReplyCheck has stored about you on your device.</li>
+        <li><strong>Delete:</strong> use Settings → Delete all data, or uninstall the app, to remove your history, saved replies and preferences from your device. The count of free uses stays until you uninstall the app.</li>
         <li><strong>Export:</strong> use Settings → Export my data to download a JSON file containing your rewrite history, saved replies, and preferences.</li>
         <li><strong>Cancel subscription:</strong> manage or cancel through Settings → Apple ID → Subscriptions, in accordance with App Store terms.</li>
       </ul>
